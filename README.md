@@ -1,4 +1,4 @@
-![logo](https://github.com/ItsVikasA/ItsVikasA/blob/main/c.jpg)
+![logo](https://github.com/ItsVikasA/ItsVikasA/blob/main/Vikas_LinkedIn_1584x396.png)
 
 
 
